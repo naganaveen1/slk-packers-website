@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --slk-navy: #071D49;
+    --slk-red: #E51E26;
+    --slk-red-hover: #C8161E;
+    --slk-light-blue: #EFF4FC;
+    --slk-body: #34415B;
+    --slk-muted: #64748B;
+    --slk-border: #E2E8F0;
+    --slk-whatsapp: #229F4A;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #34415B;
+    background-color: #FFFFFF;
+  }
+
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.slk-container {
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .slk-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .slk-container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* Offset scroll targets for the sticky navbar */
+section[id] {
+  scroll-margin-top: 76px;
+}
+
+@media (min-width: 640px) {
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+}
+
+@keyframes subtlePulse {
+  0%, 100% {
+    box-shadow: 0 8px 24px rgba(34, 159, 74, 0.35);
+  }
+  50% {
+    box-shadow: 0 8px 30px rgba(34, 159, 74, 0.55);
+  }
+}
+
+.whatsapp-fab-glow {
+  animation: subtlePulse 3s ease-in-out infinite;
+}

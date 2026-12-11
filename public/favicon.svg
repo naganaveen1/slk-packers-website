@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#071D49" />
+  <path d="M12 27L32 13L52 27" fill="none" stroke="#E51E26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="28" y="21" width="3.5" height="3.5" fill="#FFFFFF" />
+  <rect x="32.5" y="21" width="3.5" height="3.5" fill="#FFFFFF" />
+  <rect x="28" y="25.5" width="3.5" height="3.5" fill="#FFFFFF" />
+  <rect x="32.5" y="25.5" width="3.5" height="3.5" fill="#FFFFFF" />
+  <text x="32" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-style="italic" font-size="20" fill="#FFFFFF">SLK</text>
+  <path d="M12 53C24 57 40 57 52 52" fill="none" stroke="#E51E26" stroke-width="3" stroke-linecap="round" />
+</svg>
